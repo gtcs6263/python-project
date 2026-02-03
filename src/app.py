@@ -2,7 +2,7 @@ from src.mymodule.funcs import multiply, divide
 
 
 def multiply_by_two(x):
-    return multiply(x, 2)
+    return multiply(x, 8)
 
 
 def divide_by_two(x):
